@@ -5,5 +5,7 @@
  + [1.4 API Request](https://github.com/phalapi/phalapi/wiki/1.4-API-Request) 
  + [1.5 Parameter Rule](https://github.com/phalapi/phalapi/wiki/1.5-Parameter-Rule)  
  + [1.6 API Response](https://github.com/phalapi/phalapi/wiki/1.6-API-Response)  
+ + [1.7 Database Operations](https://github.com/phalapi/phalapi/wiki/1.7-Database-Operations)  
+ + [1.8 Config](https://github.com/phalapi/phalapi/wiki/1.6-Config)  
 
 > 中文版文档，请访问：[官方文档](http://www.phalapi.net/wikis/)
