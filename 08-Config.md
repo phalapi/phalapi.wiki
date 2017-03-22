@@ -1,4 +1,3 @@
-# 1.8 Config
 ## 8.1 Simple Config Retrieving
 Generally, there are three config files in PhalApi.  
 ```
