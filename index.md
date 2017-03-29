@@ -7,8 +7,8 @@
  + [6 API Response](/wikis/en/06-API-Response.html)  
  + [7 Database Operations](/wikis/en/07-Database-Operations.html)  
  + [8 Config](/wikis/en/08-Config.html)  
- + [9 Config](/wikis/en/09-Logger.html)  
- + [10 Config](/wikis/en/10-Autoload.html)  
- + [11 Config](/wikis/en/11-Cache.html)  
+ + [9 Logger](/wikis/en/09-Logger.html)  
+ + [10 Autoload](/wikis/en/10-Autoload.html)  
+ + [11 Cache](/wikis/en/11-Cache.html)  
 
 > 中文版文档，请访问：[官方文档](http://www.phalapi.net/wikis/)
