@@ -10,5 +10,6 @@
  + [9 Logger](https://github.com/phalapi/phalapi/wiki/09-Logger)  
  + [10 Autoload](https://github.com/phalapi/phalapi/wiki/10-Autoload)  
  + [11 Cache](https://github.com/phalapi/phalapi/wiki/11-Cache)  
+ + [12 Gateway](https://github.com/phalapi/phalapi/wiki/12-Gateway) 
 
 > 中文版文档，请访问：[官方文档](http://www.phalapi.net/wikis/)
