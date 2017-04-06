@@ -11,5 +11,6 @@
  + [10 Autoload](https://github.com/phalapi/phalapi/wiki/10-Autoload)  
  + [11 Cache](https://github.com/phalapi/phalapi/wiki/11-Cache)  
  + [12 Gateway](https://github.com/phalapi/phalapi/wiki/12-Gateway) 
+ + [13 i18n](https://github.com/phalapi/phalapi/wiki/13-i18n) 
 
 > 中文版文档，请访问：[官方文档](http://www.phalapi.net/wikis/)
