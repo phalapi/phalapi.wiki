@@ -5,7 +5,7 @@
  + [4 API Request](https://github.com/phalapi/phalapi/wiki/04-API-Request) 
  + [5 Parameter Rule](https://github.com/phalapi/phalapi/wiki/05-Parameter-Rule)  
  + [6 API Response](https://github.com/phalapi/phalapi/wiki/06-API-Response)  
- + [7 Database Operations](https://github.com/phalapi/phalapi/wiki/07-Database-Operations)  
+ + [7 Database Based NotORM](https://github.com/phalapi/phalapi/wiki/07-Database-Based-NotORM)  
  + [8 Config](https://github.com/phalapi/phalapi/wiki/08-Config)  
  + [9 Logger](https://github.com/phalapi/phalapi/wiki/09-Logger)  
  + [10 Autoload](https://github.com/phalapi/phalapi/wiki/10-Autoload)  

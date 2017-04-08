@@ -5,7 +5,7 @@
  + [4 API Request](/wikis/en/04-API-Request.html)  
  + [5 Parameter Rule](/wikis/en/05-Parameter-Rule.html)  
  + [6 API Response](/wikis/en/06-API-Response.html)  
- + [7 Database Operations](/wikis/en/07-Database-Operations.html)  
+ + [7 Database Based NotORM](/wikis/en/07-Database-Based-NotORM.html)  
  + [8 Config](/wikis/en/08-Config.html)  
  + [9 Logger](/wikis/en/09-Logger.html)  
  + [10 Autoload](/wikis/en/10-Autoload.html)  
