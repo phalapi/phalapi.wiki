@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 ## Contents
  + [1 Create your project](https://github.com/phalapi/phalapi/wiki/01-create-your-project)
  + [2 Tutorial](https://github.com/phalapi/phalapi/wiki/02-tutorial)
